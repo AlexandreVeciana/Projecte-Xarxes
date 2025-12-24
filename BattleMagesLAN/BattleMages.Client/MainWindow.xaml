@@ -1,0 +1,192 @@
+﻿<Window x:Class="BattleMagesClientWPF.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Battle Mages - LAN Multiplayer" 
+        Height="800" Width="950"
+        MinHeight="750" MinWidth="900"
+        Background="#1a1a2e"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="CanResize">
+    
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="60"/>
+            <RowDefinition Height="200"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="180"/>
+        </Grid.RowDefinitions>
+
+
+        <!-- Header -->
+        <Border Grid.Row="0" Background="#16213e" Padding="15">
+            <TextBlock Text="⚔️ BATTLE MAGES ⚔️" 
+                       FontSize="24" FontWeight="Bold" 
+                       Foreground="#e94560" 
+                       HorizontalAlignment="Center"
+                       VerticalAlignment="Center"/>
+        </Border>
+
+
+        <!-- Player Stats - Side by Side -->
+        <Grid Grid.Row="1" Margin="20,10">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="80"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- Your Stats (LEFT) -->
+            <Border Grid.Column="0" Background="#16213e" CornerRadius="10" Padding="15">
+                <StackPanel VerticalAlignment="Center">
+                    <TextBlock x:Name="txtMyClass" Text="YOU - MAGE" FontSize="16" FontWeight="Bold" 
+                               Foreground="#4ecdc4" HorizontalAlignment="Center" Margin="0,0,0,10"/>
+                    
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,4">
+                        <TextBlock Text="❤️ HP:" FontSize="13" Foreground="White" Width="55" VerticalAlignment="Center"/>
+                        <ProgressBar x:Name="HpMe" Width="200" Height="24" Maximum="25" Value="25" 
+                                     Foreground="#ff6b6b" Background="#2a2a3e"/>
+                        <TextBlock x:Name="HpMeText" Text="25/25" FontSize="13" Foreground="White" 
+                                   Margin="10,0,0,0" Width="50" VerticalAlignment="Center" FontWeight="Bold"/>
+                    </StackPanel>
+                    
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,4">
+                        <TextBlock Text="⚡ MP:" FontSize="13" Foreground="White" Width="55" VerticalAlignment="Center"/>
+                        <ProgressBar x:Name="MpMe" Width="200" Height="24" Maximum="10" Value="10" 
+                                     Foreground="#4ecdc4" Background="#2a2a3e"/>
+                        <TextBlock x:Name="MpMeText" Text="10/10" FontSize="13" Foreground="White" 
+                                   Margin="10,0,0,0" Width="50" VerticalAlignment="Center" FontWeight="Bold"/>
+                    </StackPanel>
+                    
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,4">
+                        <TextBlock Text="🌟 ULT:" FontSize="13" Foreground="White" Width="55" VerticalAlignment="Center"/>
+                        <ProgressBar x:Name="UltMe" Width="200" Height="24" Maximum="5" Value="0" 
+                                     Foreground="#ffd93d" Background="#2a2a3e"/>
+                        <TextBlock x:Name="UltMeText" Text="0/5" FontSize="13" Foreground="White" 
+                                   Margin="10,0,0,0" Width="50" VerticalAlignment="Center" FontWeight="Bold"/>
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+
+            <!-- VS Divider (CENTER) -->
+            <TextBlock Grid.Column="1" Text="&#x0a;VS&#x0a;" FontSize="16" FontWeight="Bold" 
+                       Foreground="#e94560" HorizontalAlignment="Center" VerticalAlignment="Center"
+                       TextAlignment="Center" LineHeight="22"/>
+                       
+            <!-- Enemy Stats (RIGHT) -->
+            <Border Grid.Column="2" Background="#16213e" CornerRadius="10" Padding="15">
+                <StackPanel VerticalAlignment="Center">
+                    <TextBlock x:Name="txtEnemyClass" Text="OPPONENT - MAGE" FontSize="16" FontWeight="Bold" 
+                            Foreground="#ff6b6b" HorizontalAlignment="Center" Margin="0,0,0,10"/>
+                    
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,4">
+                        <TextBlock Text="❤️ HP:" FontSize="13" Foreground="White" Width="55" VerticalAlignment="Center"/>
+                        <ProgressBar x:Name="HpEnemy" Width="200" Height="24" Maximum="25" Value="25" 
+                                    Foreground="#ff6b6b" Background="#2a2a3e"/>
+                        <TextBlock x:Name="HpEnemyText" Text="25/25" FontSize="13" Foreground="White" 
+                                Margin="10,0,0,0" Width="50" VerticalAlignment="Center" FontWeight="Bold"/>
+                    </StackPanel>
+                    
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,4">
+                        <TextBlock Text="⚡ MP:" FontSize="13" Foreground="White" Width="55" VerticalAlignment="Center"/>
+                        <ProgressBar x:Name="MpEnemy" Width="200" Height="24" Maximum="10" Value="10" 
+                                    Foreground="#4ecdc4" Background="#2a2a3e"/>
+                        <TextBlock x:Name="MpEnemyText" Text="10/10" FontSize="13" Foreground="White" 
+                                Margin="10,0,0,0" Width="50" VerticalAlignment="Center" FontWeight="Bold"/>
+                    </StackPanel>
+                    
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,4">
+                        <TextBlock Text="🌟 ULT:" FontSize="13" Foreground="White" Width="55" VerticalAlignment="Center"/>
+                        <ProgressBar x:Name="UltEnemy" Width="200" Height="24" Maximum="5" Value="0" 
+                                    Foreground="#ffd93d" Background="#2a2a3e"/>
+                        <TextBlock x:Name="UltEnemyText" Text="0/5" FontSize="13" Foreground="White" 
+                                Margin="10,0,0,0" Width="50" VerticalAlignment="Center" FontWeight="Bold"/>
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+        </Grid>
+
+
+        <!-- Spell Buttons -->
+        <Border Grid.Row="2" Background="#16213e" Padding="15">
+            <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+                <StackPanel Name="SpellPanel" Orientation="Horizontal" HorizontalAlignment="Center">
+                    <!-- Attack Spells Column -->
+                    <StackPanel Margin="10,0">
+                        <TextBlock Text="⚔️ Attack Spells" FontSize="15" FontWeight="Bold" 
+                                   Foreground="#e94560" Margin="0,0,0,12" HorizontalAlignment="Center"/>
+                        <Button Name="btnLightning" Content="⚡ Lightning (4 MP - 7 DMG)" 
+                                Click="CastSpell_Click" Tag="Lightning" 
+                                Height="38" Width="200" Margin="5"
+                                Background="#ffd93d" Foreground="Black" FontWeight="Bold" FontSize="12"/>
+                        <Button Name="btnFireball" Content="🔥 Fireball (3 MP - 5 DMG)" 
+                                Click="CastSpell_Click" Tag="Fireball" 
+                                Height="38" Width="200" Margin="5" 
+                                Background="#ff4757" Foreground="White" FontWeight="Bold" FontSize="12"/>
+                        <Button Name="btnIceSpike" Content="❄️ Ice Spike (2 MP - 3 DMG)" 
+                                Click="CastSpell_Click" Tag="IceSpike" 
+                                Height="38" Width="200" Margin="5"
+                                Background="#5f89ff" Foreground="White" FontWeight="Bold" FontSize="12"/>
+                        <Button Name="btnArcaneBolt" Content="✨ Arcane Bolt (1 MP - 1 DMG)" 
+                                Click="CastSpell_Click" Tag="ArcaneBolt" 
+                                Height="38" Width="200" Margin="5"
+                                Background="#a29bfe" Foreground="White" FontWeight="Bold" FontSize="12"/>
+                    </StackPanel>
+                    
+                    <!-- Parry Spells Column -->
+                    <StackPanel Margin="10,0">
+                        <TextBlock Text="🛡️ Parry Spells" FontSize="15" FontWeight="Bold" 
+                                   Foreground="#4ecdc4" Margin="0,0,0,12" HorizontalAlignment="Center"/>
+                        <Button Name="btnStaticSphere" Content="⚡ Static Sphere (3 MP)" 
+                                Click="CastSpell_Click" Tag="StaticSphere" 
+                                Height="38" Width="200" Margin="5" 
+                                Background="#f9ca24" Foreground="Black" FontWeight="Bold" FontSize="12"/>
+                        <Button Name="btnHeatShield" Content="🛡️ Heat Shield (2 MP)" 
+                                Click="CastSpell_Click" Tag="HeatShield" 
+                                Height="38" Width="200" Margin="5" 
+                                Background="#ff6348" Foreground="White" FontWeight="Bold" FontSize="12"/>
+                        <Button Name="btnIceBlock" Content="🧊 Ice Block (1 MP)" 
+                                Click="CastSpell_Click" Tag="IceBlock" 
+                                Height="38" Width="200" Margin="5" 
+                                Background="#74b9ff" Foreground="White" FontWeight="Bold" FontSize="12"/>
+                        <Button Name="btnMagicBarrier" Content="🌟 Magic Barrier (3 MP)" 
+                                Click="CastSpell_Click" Tag="MagicBarrier" 
+                                Height="38" Width="200" Margin="5" 
+                                Background="#6c5ce7" Foreground="White" FontWeight="Bold" FontSize="12"/>
+                    </StackPanel>
+                    
+                    <!-- Utility + Ultimate Column -->
+                    <StackPanel Margin="10,0">
+                        <TextBlock Text="🔮 Special" FontSize="15" FontWeight="Bold" 
+                                   Foreground="#95e1d3" Margin="0,0,0,12" HorizontalAlignment="Center"/>
+                        <Button Name="btnMeditate" Content="🧘 Meditate (FREE +3 MP)" 
+                                Click="CastSpell_Click" Tag="Meditate" 
+                                Height="38" Width="200" Margin="5" 
+                                Background="#38ada9" Foreground="White" FontWeight="Bold" FontSize="12"/>
+                        
+                        <TextBlock Text="💥 ULTIMATE" FontSize="15" FontWeight="Bold" 
+                                   Foreground="#ffd93d" Margin="0,20,0,12" HorizontalAlignment="Center"/>
+                        <Button Name="btnUltimate" Content="🌟 ULTIMATE (5 Charge)" 
+                                Click="CastSpell_Click" Tag="ULTIMATE_PLACEHOLDER" 
+                                Height="50" Width="200" Margin="5" 
+                                Background="#e67e22" Foreground="White" FontWeight="Bold" FontSize="13"
+                                IsEnabled="False"/>
+                    </StackPanel>
+                </StackPanel>
+            </ScrollViewer>
+        </Border>
+
+        <!-- Game Log -->
+        <Border Grid.Row="3" Background="#0f0f1e" BorderBrush="#e94560" BorderThickness="0,2,0,0">
+            <DockPanel>
+                <TextBlock DockPanel.Dock="Top" Text="📜 BATTLE LOG" 
+                           FontSize="12" FontWeight="Bold" 
+                           Foreground="#e94560" 
+                           Margin="10,5" />
+                
+                <ListBox x:Name="Log" Background="#0f0f1e" Foreground="#c9d1d9" 
+                         BorderThickness="0" FontFamily="Consolas" FontSize="11"
+                         ScrollViewer.VerticalScrollBarVisibility="Auto"/>
+            </DockPanel>
+        </Border>
+    </Grid>
+</Window>

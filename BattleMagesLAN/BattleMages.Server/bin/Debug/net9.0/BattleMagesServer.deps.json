@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "BattleMagesServer/1.0.0": {
+        "dependencies": {
+          "BattleMages.Shared": "1.0.0"
+        },
+        "runtime": {
+          "BattleMagesServer.dll": {}
+        }
+      },
+      "BattleMages.Shared/1.0.0": {
+        "runtime": {
+          "BattleMages.Shared.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "BattleMagesServer/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "BattleMages.Shared/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

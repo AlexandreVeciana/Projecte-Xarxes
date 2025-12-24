@@ -1,0 +1,98 @@
+{
+  "version": 3,
+  "targets": {
+    "net9.0-windows7.0": {
+      "BattleMages.Shared/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "compile": {
+          "bin/placeholder/BattleMages.Shared.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/BattleMages.Shared.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "BattleMages.Shared/1.0.0": {
+      "type": "project",
+      "path": "../BattleMages.Shared/BattleMages.Shared.csproj",
+      "msbuildProject": "../BattleMages.Shared/BattleMages.Shared.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net9.0-windows7.0": [
+      "BattleMages.Shared >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\Sanpi\\.nuget\\packages\\": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "C:\\Users\\Sanpi\\Desktop\\UNIVERSITAT\\ProjectesXarxes\\Projecte-Xarxes\\BattleMagesLAN\\BattleMages.Client\\BattleMagesClient.csproj",
+      "projectName": "BattleMagesClient",
+      "projectPath": "C:\\Users\\Sanpi\\Desktop\\UNIVERSITAT\\ProjectesXarxes\\Projecte-Xarxes\\BattleMagesLAN\\BattleMages.Client\\BattleMagesClient.csproj",
+      "packagesPath": "C:\\Users\\Sanpi\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Sanpi\\Desktop\\UNIVERSITAT\\ProjectesXarxes\\Projecte-Xarxes\\BattleMagesLAN\\BattleMages.Client\\obj\\",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "C:\\Users\\Sanpi\\AppData\\Roaming\\NuGet\\NuGet.Config"
+      ],
+      "originalTargetFrameworks": [
+        "net9.0-windows"
+      ],
+      "sources": {
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net9.0-windows7.0": {
+          "targetAlias": "net9.0-windows",
+          "projectReferences": {
+            "C:\\Users\\Sanpi\\Desktop\\UNIVERSITAT\\ProjectesXarxes\\Projecte-Xarxes\\BattleMagesLAN\\BattleMages.Shared\\BattleMages.Shared.csproj": {
+              "projectPath": "C:\\Users\\Sanpi\\Desktop\\UNIVERSITAT\\ProjectesXarxes\\Projecte-Xarxes\\BattleMagesLAN\\BattleMages.Shared\\BattleMages.Shared.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "9.0.300"
+    },
+    "frameworks": {
+      "net9.0-windows7.0": {
+        "targetAlias": "net9.0-windows",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          },
+          "Microsoft.WindowsDesktop.App.WPF": {
+            "privateAssets": "none"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.307/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

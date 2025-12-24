@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Sanpi\\Desktop\\UNIVERSITAT\\Projecte Xarxes\\Server\\Server.csproj",
+      "projectUniqueName": "C:\\Users\\Sanpi\\Desktop\\UNIVERSITAT\\ProjectesXarxes\\Projecte-Xarxes\\Projecte Xarxes\\Server\\Server.csproj",
       "projectName": "Server",
-      "projectPath": "C:\\Users\\Sanpi\\Desktop\\UNIVERSITAT\\Projecte Xarxes\\Server\\Server.csproj",
+      "projectPath": "C:\\Users\\Sanpi\\Desktop\\UNIVERSITAT\\ProjectesXarxes\\Projecte-Xarxes\\Projecte Xarxes\\Server\\Server.csproj",
       "packagesPath": "C:\\Users\\Sanpi\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Sanpi\\Desktop\\UNIVERSITAT\\Projecte Xarxes\\Server\\obj\\",
+      "outputPath": "C:\\Users\\Sanpi\\Desktop\\UNIVERSITAT\\ProjectesXarxes\\Projecte-Xarxes\\Projecte Xarxes\\Server\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Sanpi\\AppData\\Roaming\\NuGet\\NuGet.Config"

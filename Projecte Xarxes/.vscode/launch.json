@@ -1,0 +1,27 @@
+{
+  "version": "0.2.0",
+  "compounds": [
+    {
+      "name": "Run Server + Client",
+      "configurations": ["Server", "Client"]
+    }
+  ],
+  "configurations": [
+    {
+      "name": "Server",
+      "type": "coreclr",
+      "request": "launch",
+      "program": "${workspaceFolder}/Server/bin/Debug/net9.0/Server.dll",
+      "cwd": "${workspaceFolder}/Server",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Client",
+      "type": "coreclr",
+      "request": "launch",
+      "program": "${workspaceFolder}/Client/bin/Debug/net9.0/Client.dll",
+      "cwd": "${workspaceFolder}/Client",
+      "console": "integratedTerminal"
+    }
+  ]
+}

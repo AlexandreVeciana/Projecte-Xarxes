@@ -1,0 +1,11 @@
+C:\Users\Sanpi\Desktop\UNIVERSITAT\BattleMagesLAN\BattleMages.Shared\bin\Release\net9.0\BattleMages.Shared.deps.json
+C:\Users\Sanpi\Desktop\UNIVERSITAT\BattleMagesLAN\BattleMages.Shared\bin\Release\net9.0\BattleMages.Shared.dll
+C:\Users\Sanpi\Desktop\UNIVERSITAT\BattleMagesLAN\BattleMages.Shared\bin\Release\net9.0\BattleMages.Shared.pdb
+C:\Users\Sanpi\Desktop\UNIVERSITAT\BattleMagesLAN\BattleMages.Shared\obj\Release\net9.0\BattleMages.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sanpi\Desktop\UNIVERSITAT\BattleMagesLAN\BattleMages.Shared\obj\Release\net9.0\BattleMages.Shared.AssemblyInfoInputs.cache
+C:\Users\Sanpi\Desktop\UNIVERSITAT\BattleMagesLAN\BattleMages.Shared\obj\Release\net9.0\BattleMages.Shared.AssemblyInfo.cs
+C:\Users\Sanpi\Desktop\UNIVERSITAT\BattleMagesLAN\BattleMages.Shared\obj\Release\net9.0\BattleMages.Shared.csproj.CoreCompileInputs.cache
+C:\Users\Sanpi\Desktop\UNIVERSITAT\BattleMagesLAN\BattleMages.Shared\obj\Release\net9.0\BattleMages.Shared.dll
+C:\Users\Sanpi\Desktop\UNIVERSITAT\BattleMagesLAN\BattleMages.Shared\obj\Release\net9.0\refint\BattleMages.Shared.dll
+C:\Users\Sanpi\Desktop\UNIVERSITAT\BattleMagesLAN\BattleMages.Shared\obj\Release\net9.0\BattleMages.Shared.pdb
+C:\Users\Sanpi\Desktop\UNIVERSITAT\BattleMagesLAN\BattleMages.Shared\obj\Release\net9.0\ref\BattleMages.Shared.dll

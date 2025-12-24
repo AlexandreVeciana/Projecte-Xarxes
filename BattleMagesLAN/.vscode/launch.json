@@ -1,0 +1,45 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Server",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build-server",
+            "program": "${workspaceFolder}/BattleMages.Server/bin/Debug/net9.0/BattleMagesServer.dll",
+            "cwd": "${workspaceFolder}/BattleMages.Server",
+            "console": "integratedTerminal",
+            "stopAtEntry": false
+        },
+        {
+            "name": "Client 1 (WPF)",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build-client-wpf",
+            "program": "${workspaceFolder}/BattleMages.Client/bin/Debug/net9.0-windows/BattleMagesClient.dll",
+            "cwd": "${workspaceFolder}/BattleMages.Client",
+            "console": "integratedTerminal",
+            "stopAtEntry": false
+        },
+        {
+            "name": "Client 2 (WPF)",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build-client-wpf",
+            "program": "${workspaceFolder}/BattleMages.Client/bin/Debug/net9.0-windows/BattleMagesClient.dll",
+            "cwd": "${workspaceFolder}/BattleMages.Client",
+            "console": "integratedTerminal",
+            "stopAtEntry": false
+        }
+    ],
+    "compounds": [
+        {
+            "name": "Run BattleMages (Server + 2 WPF Clients)",
+            "configurations": [
+                "Server",
+                "Client 1 (WPF)",
+                "Client 2 (WPF)"
+            ]
+        }
+    ]
+}
