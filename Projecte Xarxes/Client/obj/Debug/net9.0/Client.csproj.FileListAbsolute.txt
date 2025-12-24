@@ -1,0 +1,14 @@
+C:\Users\Sanpi\Desktop\UNIVERSITAT\Projecte Xarxes\Client\bin\Debug\net9.0\Client.exe
+C:\Users\Sanpi\Desktop\UNIVERSITAT\Projecte Xarxes\Client\bin\Debug\net9.0\Client.deps.json
+C:\Users\Sanpi\Desktop\UNIVERSITAT\Projecte Xarxes\Client\bin\Debug\net9.0\Client.runtimeconfig.json
+C:\Users\Sanpi\Desktop\UNIVERSITAT\Projecte Xarxes\Client\bin\Debug\net9.0\Client.dll
+C:\Users\Sanpi\Desktop\UNIVERSITAT\Projecte Xarxes\Client\bin\Debug\net9.0\Client.pdb
+C:\Users\Sanpi\Desktop\UNIVERSITAT\Projecte Xarxes\Client\obj\Debug\net9.0\Client.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sanpi\Desktop\UNIVERSITAT\Projecte Xarxes\Client\obj\Debug\net9.0\Client.AssemblyInfoInputs.cache
+C:\Users\Sanpi\Desktop\UNIVERSITAT\Projecte Xarxes\Client\obj\Debug\net9.0\Client.AssemblyInfo.cs
+C:\Users\Sanpi\Desktop\UNIVERSITAT\Projecte Xarxes\Client\obj\Debug\net9.0\Client.csproj.CoreCompileInputs.cache
+C:\Users\Sanpi\Desktop\UNIVERSITAT\Projecte Xarxes\Client\obj\Debug\net9.0\Client.dll
+C:\Users\Sanpi\Desktop\UNIVERSITAT\Projecte Xarxes\Client\obj\Debug\net9.0\refint\Client.dll
+C:\Users\Sanpi\Desktop\UNIVERSITAT\Projecte Xarxes\Client\obj\Debug\net9.0\Client.pdb
+C:\Users\Sanpi\Desktop\UNIVERSITAT\Projecte Xarxes\Client\obj\Debug\net9.0\Client.genruntimeconfig.cache
+C:\Users\Sanpi\Desktop\UNIVERSITAT\Projecte Xarxes\Client\obj\Debug\net9.0\ref\Client.dll
